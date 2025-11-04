@@ -1,0 +1,896 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1722855402636
+  modified: 1722855402636
+  description: ""
+collection:
+  - name: Kong-parent
+    meta:
+      id: fld_b9465e72ca874351b6c96f0b3a6984bc
+      created: 1696519907980
+      modified: 1748689959391
+      sortKey: -1739525573826.125
+      description: ""
+    children:
+      - name: DEV
+        meta:
+          id: fld_7e56025872764cc58b7c244cd2e2fed4
+          created: 1696519907984
+          modified: 1737626433930
+          sortKey: -1696519908372
+          description: ""
+        children:
+          - name: ACCOUNTLOOKUP-API
+            meta:
+              id: fld_d8ba4acce1684956aadb4c2f79b2c274
+              created: 1696519907987
+              modified: 1696519907987
+              sortKey: -1696519907987
+              description: ""
+          - name: GIFTCARD-API
+            meta:
+              id: fld_8b151cd5d5a2479c81c60b8127c4ff62
+              created: 1696519907999
+              modified: 1696519907999
+              sortKey: -1696519907999
+              description: ""
+          - name: PAYPAL
+            meta:
+              id: fld_f12b4eb472a1456696decac4a993b2d9
+              created: 1696519908017
+              modified: 1696519908017
+              sortKey: -1696519908017
+              description: ""
+          - name: FRAUDCHECK
+            meta:
+              id: fld_b20e18acff3e4d1790cfa8366d1073e7
+              created: 1696519908021
+              modified: 1696519908021
+              sortKey: -1696519908021
+              description: ""
+          - name: TOKEN-SERVICE
+            meta:
+              id: fld_019f5b9c7b61447aa0df1afe9f227c17
+              created: 1696519908027
+              modified: 1696519908027
+              sortKey: -1696519908027
+              description: ""
+          - name: PAYMENT-API
+            meta:
+              id: fld_8e74924b75a54d4bafd64702f6dc5e35
+              created: 1696519908036
+              modified: 1696519908036
+              sortKey: -1696519908036
+              description: ""
+          - name: TOKENIZATION
+            meta:
+              id: fld_4f63a90a357c4668acae2d5a77fe76dc
+              created: 1696519908052
+              modified: 1696519908052
+              sortKey: -1696519908052
+              description: ""
+          - name: PRIVATELABEL-API
+            meta:
+              id: fld_de485543a9dd4e24a59f291d53ed615d
+              created: 1708951027833
+              modified: 1708951038135
+              sortKey: -1696519908155
+              description: ""
+          - name: Brandedcard
+            meta:
+              id: fld_d583334ecbbe41e1a0e3ff7199dfa06b
+              created: 1729600790419
+              modified: 1729600794744
+              sortKey: -1696519908355
+              description: ""
+          - name: Nginx
+            meta:
+              id: fld_8215ea5b84ec4cf18c4852fc5cd9a548
+              created: 1737449307189
+              modified: 1737449307189
+              sortKey: -1737449307189
+              description: ""
+          - name: syfpostback-accountdetails
+            meta:
+              id: fld_2da5e0308fa0467290f9047849855384
+              created: 1739869275762
+              modified: 1739871616762
+              sortKey: -1696519908405
+              description: ""
+      - name: STAGE
+        meta:
+          id: fld_7b6b933feb2645f6bd746b14658f1343
+          created: 1696519908057
+          modified: 1728482806495
+          sortKey: -1696519908322
+          description: ""
+        children:
+          - name: ACCOUNTLOOKUP-API
+            meta:
+              id: fld_3562e63b3ca5410191c9620ba2105382
+              created: 1696519908059
+              modified: 1725295930247
+              sortKey: -1725294938468
+              description: ""
+          - name: GIFTCARD-API
+            meta:
+              id: fld_f59ec83c95e040938db1e0662aedf4ee
+              created: 1696519908071
+              modified: 1725295940404
+              sortKey: -1725294938418
+              description: ""
+          - name: PAYPAL
+            meta:
+              id: fld_6300c7ed0c1b459e8259b030cf427568
+              created: 1696519908083
+              modified: 1725295945426
+              sortKey: -1725294938393
+              description: ""
+          - name: PRIVATELABEL-API
+            meta:
+              id: fld_1a19d6c575f3402c964d1c1132c8ab50
+              created: 1696519908088
+              modified: 1725295967128
+              sortKey: -1725294938374.25
+              description: ""
+          - name: PAYMENT-SIMULATION
+            meta:
+              id: fld_de93e1ae98e9422ca7ad7d9d31d257ed
+              created: 1696519908091
+              modified: 1725295969516
+              sortKey: -1725294938377.375
+              description: ""
+          - name: PAYMENT-API
+            meta:
+              id: fld_2df40b2c73414c06a0c4f341f2a5db1a
+              created: 1696519908096
+              modified: 1725295957461
+              sortKey: -1725294938380.5
+              description: ""
+          - name: TOKEN_SERVICE
+            meta:
+              id: fld_4875efc175f44754be6f78759b633d19
+              created: 1696519908109
+              modified: 1725295973175
+              sortKey: -1696519908123.5
+              description: ""
+          - name: FRAUDCHECK
+            meta:
+              id: fld_935f6d2e92834998828394c3a330a04e
+              created: 1696519908121
+              modified: 1696519908121
+              sortKey: -1696519908121
+              description: ""
+            children:
+              - name: EMVKEYS
+                meta:
+                  id: fld_f783fb900764487e80dcca6b32ecadff
+                  created: 1696519908126
+                  modified: 1725295975297
+                  sortKey: -1696519908224
+                  description: ""
+          - name: EPG-TOKENIZATION
+            meta:
+              id: fld_52dc0242afb74f00b7ea798369bfdb23
+              created: 1696519908130
+              modified: 1753089629796
+              sortKey: -1696519908129.5
+              description: ""
+          - name: DATASHARE-PRODATASHARE
+            meta:
+              id: fld_9003b7f9359d41138c066010283ca991
+              created: 1725294938368
+              modified: 1725295991169
+              sortKey: -1725294938368
+              description: ""
+          - name: 3DS
+            meta:
+              id: fld_5530f60474d94cce9c9b99672cff9320
+              created: 1727762130211
+              modified: 1727762130211
+              sortKey: -1727762130211
+              description: ""
+          - name: syfpostback-accountdetails
+            meta:
+              id: fld_5d4eb6bda229445ba94c7a4c4e908667
+              created: 1744887678123
+              modified: 1744887688525
+              sortKey: -1726528534339.5
+              description: ""
+      - name: PERF
+        meta:
+          id: fld_50e4ad1831e845b0aa6a9ab2a4a71901
+          created: 1696519908134
+          modified: 1729064412011
+          sortKey: -1696519908297
+          description: ""
+        children:
+          - name: ACCOUNTLOOKUP-API
+            meta:
+              id: fld_b08e08a8eac14bf7ad8198dbf2f2ad1b
+              created: 1696519908135
+              modified: 1696519908135
+              sortKey: -1696519908135
+              description: ""
+          - name: GIFTCARD-API
+            meta:
+              id: fld_32ccc71a102b49af807b64255310179f
+              created: 1696519908138
+              modified: 1696519908138
+              sortKey: -1696519908138
+              description: ""
+          - name: PAYPAL
+            meta:
+              id: fld_8a654eca8d8d43b2b4a69dc506b32eae
+              created: 1696519908144
+              modified: 1696519908144
+              sortKey: -1696519908144
+              description: ""
+          - name: PAYMENT-API
+            meta:
+              id: fld_e5b4bcce10544d3aa4dad9756a53cb57
+              created: 1696519908148
+              modified: 1696519908148
+              sortKey: -1696519908148
+              description: ""
+          - name: FRAUDCHECK
+            meta:
+              id: fld_82c675f862124c9591a097ca718a07dd
+              created: 1696519908156
+              modified: 1696519908156
+              sortKey: -1696519908156
+              description: ""
+          - name: TOKEN-SERVICE
+            meta:
+              id: fld_4fb13794a4764a778589ed430c532da3
+              created: 1696519908160
+              modified: 1696519908160
+              sortKey: -1696519908160
+              description: ""
+          - name: EPG-TOKENIZATION
+            meta:
+              id: fld_1cda5aa081b84830aa7f3efef996bc86
+              created: 1696519908170
+              modified: 1696519908170
+              sortKey: -1696519908170
+              description: ""
+          - name: PRIVATELABEL-API
+            meta:
+              id: fld_34de7b10249743b28643ad21068513e0
+              created: 1705664353994
+              modified: 1705664410276
+              sortKey: -1696519908272
+              description: ""
+          - name: BCS
+            meta:
+              id: fld_1e68def7cd444f268a9f38640f34c8b3
+              created: 1708610709433
+              modified: 1708610709433
+              sortKey: -1708610709433
+              description: ""
+      - name: B2B
+        meta:
+          id: fld_3f11fea5e3524f7e8d73f1564efd0899
+          created: 1696519908172
+          modified: 1720012722483
+          sortKey: -1696519908284.5
+          description: ""
+        children:
+          - name: syfaccountdetails-postback-api
+            meta:
+              id: fld_64a9bf36676b425db5d5875c25f3e6a6
+              created: 1739801320471
+              modified: 1739801320471
+              sortKey: -1739801320471
+              description: ""
+      - name: PROD
+        meta:
+          id: fld_893efe0f51dd40da89657751f4e27bf1
+          created: 1702375358513
+          modified: 1702375380401
+          sortKey: -1696519908272
+          description: ""
+  - name: Vault
+    meta:
+      id: fld_f54c6d5cdcb7466eaf581ca29b73799a
+      created: 1702374790267
+      modified: 1748689962734
+      sortKey: -1739525573898
+      description: ""
+    children:
+      - name: NPE
+        meta:
+          id: fld_77953fa483bc4bba9aae3f39c84c7b9a
+          created: 1702374790268
+          modified: 1702374790268
+          sortKey: -1702374790268
+          description: ""
+      - name: PROD
+        meta:
+          id: fld_9291766ef08b4b2f9f12b234ee626459
+          created: 1702374790273
+          modified: 1702374790273
+          sortKey: -1702374790273
+          description: ""
+      - name: NPE-OSS
+        meta:
+          id: fld_ca850ce067db4714adf051e2da50b5f0
+          created: 1715582554091
+          modified: 1715582554091
+          sortKey: -1715582554091
+          description: ""
+      - name: PROD-OSS-CDE
+        meta:
+          id: fld_bb6f2b7bd43d4a5d90a93dc31c4372ab
+          created: 1718282876054
+          modified: 1721067535806
+          sortKey: -1715418499092.5
+          description: ""
+      - name: PROD-OSS-NON-CDE
+        meta:
+          id: fld_9e4102c07088453a9aad69f2b6a79b75
+          created: 1721067528800
+          modified: 1721067528800
+          sortKey: -1712185593226.25
+          description: ""
+  - name: Certegy-testing
+    meta:
+      id: fld_076c3f0e8292484184b916e97df98ae2
+      created: 1718965138810
+      modified: 1748689966167
+      sortKey: -1735121854176
+      description: ""
+  - name: GiftcardProvisionRegister-API
+    meta:
+      id: fld_5739af2765b14d1c93fd98f57d4bcde0
+      created: 1719586428544
+      modified: 1753874745398
+      sortKey: -1739525573835.5
+      description: ""
+    children:
+      - name: Localhost
+        meta:
+          id: fld_5b1a72308d3a429d8165429978bba632
+          created: 1716990507489
+          modified: 1753874745398
+          sortKey: -1719586428670
+          description: ""
+      - name: KONG-DMZ-DEV
+        meta:
+          id: fld_8003c9a5e47844459b62a72a8c3b3ac5
+          created: 1719586428547
+          modified: 1719586510420
+          sortKey: -1719586428695
+          description: ""
+      - name: CARBON-DEV
+        meta:
+          id: fld_29fbd5c5ad814683ba856f786f9f8f34
+          created: 1719586428558
+          modified: 1719586508771
+          sortKey: -1719586428720
+          description: ""
+      - name: Direct-SVS
+        meta:
+          id: fld_fe4b270014ca413782324ed1aea65c5d
+          created: 1719586428570
+          modified: 1719586505712
+          sortKey: -1719586428770
+          description: ""
+      - name: KONG-ONPREM-DEV
+        meta:
+          id: fld_c0dd5a8cc6f848f18469b70591dffea0
+          created: 1719940225942
+          modified: 1719940225942
+          sortKey: -1719586428682.5
+          description: ""
+      - name: KONG-DMZ-QA
+        meta:
+          id: fld_5a12c3e090a447ea8b01c0b215928659
+          created: 1721023140373
+          modified: 1721023140373
+          sortKey: -1719586428688.75
+          description: ""
+      - name: KONG-ONPREM-QA
+        meta:
+          id: fld_69a0429d3b364e11a52db2792184f9a1
+          created: 1738940543523
+          modified: 1752787850246
+          sortKey: -1719586428676.25
+          description: ""
+      - name: F5-GTM
+        meta:
+          id: fld_87882f777634423298c324756e207dd5
+          created: 1741068533880
+          modified: 1741068533880
+          sortKey: -1719586428607.5
+          description: ""
+      - name: CARBON-QA
+        meta:
+          id: fld_56935535eae640ad82bd37a3cb94db95
+          created: 1742476427393
+          modified: 1742476427393
+          sortKey: -1719586428707.5
+          description: ""
+  - name: Egiftcard-API
+    meta:
+      id: fld_40ad8bdd6d664157982a7014bef55bd8
+      created: 1724833573182
+      modified: 1751366086438
+      sortKey: -1739525573873
+      description: ""
+    children:
+      - name: KONG-DMZ
+        meta:
+          id: fld_57baa60132fb40038f47ed78a63e9e4b
+          created: 1724833573183
+          modified: 1724833573183
+          sortKey: -1724833567661
+          description: ""
+      - name: KONG-DMZ-PROD
+        meta:
+          id: fld_d64c49c2473e49428971d457ced371e9
+          created: 1724833573211
+          modified: 1724833573211
+          sortKey: -1724833567656
+          description: ""
+      - name: KONG-OnPrem
+        meta:
+          id: fld_d11182403c1a4cbf93425fb3b6c19af2
+          created: 1724833573239
+          modified: 1724833573239
+          sortKey: -1724833567651
+          description: ""
+      - name: Carbon
+        meta:
+          id: fld_44e6f9ddebf34a0ebf2ec700f127fcd9
+          created: 1724833573275
+          modified: 1724833573275
+          sortKey: -1724833567647
+          description: ""
+        children:
+          - name: DEV
+            meta:
+              id: fld_ffc3fc4ada95487c86fd5acecb161618
+              created: 1724833573276
+              modified: 1724833573276
+              sortKey: -1724833567646
+              description: ""
+          - name: STAGE
+            meta:
+              id: fld_e8c7d582bb1c49bea4acfa5a3013c285
+              created: 1724833573295
+              modified: 1724833573295
+              sortKey: -1724833567640
+              description: ""
+      - name: Local
+        meta:
+          id: fld_1faf9c17b4f84146a132b8ac9a5ed0ee
+          created: 1724833573319
+          modified: 1724833573319
+          sortKey: -1724833567633
+          description: ""
+      - name: SVS
+        meta:
+          id: fld_3169c6bd8fcd4eb98bec007902f59a76
+          created: 1724833573342
+          modified: 1724833573342
+          sortKey: -1724833567627
+          description: ""
+  - name: RR
+    meta:
+      id: fld_36d0e71d3c924157b0e129b664f59c47
+      created: 1728199711840
+      modified: 1748689969604
+      sortKey: -1734020924264.25
+      description: ""
+  - name: RS-web
+    meta:
+      id: fld_3fbd14130f9c4d1ba22d27ae130fbcf2
+      created: 1729698478830
+      modified: 1748689968102
+      sortKey: -1732919994352.5
+      description: ""
+    children:
+      - name: Local
+        meta:
+          id: fld_4ff7fdf244334967903117c1fa7e9ba4
+          created: 1729698478836
+          modified: 1729698478836
+          sortKey: -1729698476105
+          description: ""
+        children:
+          - name: VAULT
+            meta:
+              id: fld_5743468c7b6347979abda6f4eb5b2ab2
+              created: 1729698478842
+              modified: 1729698478842
+              sortKey: -1729698476104
+              description: ""
+          - name: RSWEB_KONG
+            meta:
+              id: fld_86dde37b3ced45149d5ca5480358c6f8
+              created: 1729698478894
+              modified: 1729698478894
+              sortKey: -1729698476093
+              description: ""
+  - name: Egiftcard-API-PROD
+    meta:
+      id: fld_7cd3f9102f9940cd8c84fb9b6aff3a2f
+      created: 1733816238391
+      modified: 1753789825677
+      sortKey: -1739525573848
+      description: ""
+    children:
+      - name: KONG-DMZ-PROD
+        meta:
+          id: fld_020bf5db7f854c53bf810bc87dad1d3a
+          created: 1733816238428
+          modified: 1733816238428
+          sortKey: -1724833567656
+          description: ""
+      - name: KONG-ONPREM-PROD
+        meta:
+          id: fld_7c55abbd257f4205958e7568147e164f
+          created: 1733816238478
+          modified: 1748689374263
+          sortKey: -1724833567651
+          description: ""
+      - name: CARBON-PROD
+        meta:
+          id: fld_d0f7cfa43e864d0ab9b221489d9e34ba
+          created: 1733816238489
+          modified: 1748690132763
+          sortKey: -1724833567650
+          description: ""
+      - name: F5-SNI-PROD
+        meta:
+          id: fld_eb09df7d19b84fe6981778cca41bed0f
+          created: 1748689581699
+          modified: 1748690248176
+          sortKey: -1724833567649
+          description: ""
+  - name: Sectigo
+    meta:
+      id: fld_495bd02b0c604eb88d2c06b26b4fb45e
+      created: 1739525573823
+      modified: 1739525644557
+      sortKey: -1739525573823
+      description: ""
+  - name: GiftcardProvisionRegister-API-PROD
+    meta:
+      id: fld_388ba818ac5844f9ae05721d647deace
+      created: 1748678374463
+      modified: 1748843807717
+      sortKey: -1739525573829.25
+      description: ""
+    children:
+      - name: Direct-SVS
+        meta:
+          id: fld_582cc7c71f004416a8d34f1d8e78d5e9
+          created: 1748678374563
+          modified: 1748679485595
+          sortKey: -1719586428770
+          description: ""
+      - name: KONG-DMZ-PROD
+        meta:
+          id: fld_7bf7937b35544959b0c49e5d64ef5080
+          created: 1748678374598
+          modified: 1748690194006
+          sortKey: -1719586428749.6875
+          description: ""
+      - name: KONG-ONPREM-PROD
+        meta:
+          id: fld_d277f48b0ec7451f8534b951ed80109a
+          created: 1748678374622
+          modified: 1748843807717
+          sortKey: -1719586428739.5312
+          description: ""
+      - name: F5-GTM-PROD
+        meta:
+          id: fld_66b7ad58ae9a4f8ea5b41b6470467169
+          created: 1748678374680
+          modified: 1748688565792
+          sortKey: -1719586428607.5
+          description: ""
+      - name: CARBON-PROD
+        meta:
+          id: fld_0c5766dcdef04f929976d3b699d35a50
+          created: 1748678374695
+          modified: 1748690180100
+          sortKey: -1719586428729.375
+          description: ""
+  - name: booking-service
+    meta:
+      id: fld_3fe89bbf78e34675ae4c8384af6d9877
+      created: 1762267518841
+      modified: 1762267518841
+      sortKey: -1762267518841
+      description: ""
+    children:
+      - url: http://localhost:8080/api/bookings/check
+        name: booking-check-200
+        meta:
+          id: req_018d4bc6b6bb4bb48ef23ad9cc8000cb
+          created: 1762267555481
+          modified: 1762267714179
+          isPrivate: false
+          description: ""
+          sortKey: -1762267522521
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"containerType": "DRY",
+            	"containerSize": 20,
+            	"origin": "India",
+            	"destination": "Singapore",
+            	"quantity": 5
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/bookings
+        name: booking-200
+        meta:
+          id: req_deec26efab534896afdb7ba49f1a842d
+          created: 1762267578718
+          modified: 1762267708761
+          isPrivate: false
+          description: ""
+          sortKey: -1762267522421
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"containerType": "DRY",
+            	"containerSize": 20,
+            	"origin": "India",
+            	"destination": "Singapore",
+            	"quantity": 5,
+            	"timestamp": "2025-10-12T13:53:09Z"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/bookings/check
+        name: booking-check-400
+        meta:
+          id: req_1284a33d78894030a3dc9a4a76e30057
+          created: 1762267672467
+          modified: 1762267676232
+          isPrivate: false
+          description: ""
+          sortKey: -1762267522471
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"containerType": "DRY",
+            	"containerSize": 50,
+            	"origin": "India",
+            	"destination": "Singapore",
+            	"quantity": 5
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/bookings
+        name: booking-400
+        meta:
+          id: req_9fb820bf0ca548049ca346c989b6eff6
+          created: 1762267687763
+          modified: 1762267700725
+          isPrivate: false
+          description: ""
+          sortKey: -1755478706257
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"containerType": "DRY",
+            	"containerSize": 50,
+            	"origin": "India",
+            	"destination": "Singapore",
+            	"quantity": 5,
+            	"timestamp": "2025-10-12T13:53:09Z"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1722855454528
+    modified: 1753874745385
+  cookies:
+    - id: 142921bd-da98-41fa-9bc9-e42db515a9ab
+      key: JSESSIONID
+      value: E78CB39401CCD3A83141A04725AD25C4
+      domain: svc-cert.storedvalue.com
+      path: /wallet/0.1
+      secure: true
+      httpOnly: true
+      creation: 2025-03-11T16:02:11.459Z
+      hostOnly: true
+      lastAccessed: 2025-05-31T08:22:01.153Z
+    - id: 0af2e5aa-fa18-461b-a49d-5df002d59376
+      key: JSESSIONID
+      value: 1F04141B5C1B0152E19AE6F14F54832C
+      domain: apis-b2b.lowes.com
+      path: /oltp-gift
+      secure: true
+      httpOnly: true
+      creation: 2024-12-09T13:25:54.834Z
+      hostOnly: true
+      lastAccessed: 2024-12-09T13:25:54.834Z
+    - id: bc1fb83e-8955-4d3a-8f7a-ef024e209006
+      key: _abck
+      value: 7816382C3D50130310C8ACA489008E37~-1~YAAQh9cLF09vpwuVAQAAF3WbKA25g6cMwPk00EwcbiWuBQ47b1hlCV7T6Tti0PPjqZyt+o9IbGm8UjNAnm6BzcuZZ4NauVBE/AD/JcZjbryXfBog0JQLzjE3Xqj8lDxikmdUwYFJzltJtkxlRC1X1qQACCu34phexdT7jV/3/suVGp92UT2qM8Nxibmcg3S5Gw18skJK9AYdRgNm758Z+7wcCyj44TBapXXJE3Khg3eja/qAGE1k/37yUHs+ykwl/fD3xtR9XCsW3uqVYeat5ChmsnsZz3dcUJmVfCk6bm1WjFCcU+5B6f+UyhCPGw71/Osr0njK0+5/maUJNBhWKMY36Ft2xIb0rRB44zECNhxtN4sULXhmcW1Y3IZ/g7SCxJKAjJpLpt7ppzdIngsLt5UC4Dvp8JdGZZarF3TyWqjdMw4vkYIJ~-1~-1~-1
+      domain: lowes.com
+      path: /
+      secure: true
+      httpOnly: false
+      creation: 2025-02-18T07:23:26.903Z
+      lastAccessed: 2025-02-21T13:03:51.526Z
+    - id: 4400a463-fbed-4ea5-a225-feead66a1a55
+      key: bm_sz
+      value: E3EE43B0A8ACEE56C1858C22852F983D~YAAQh9cLF1BvpwuVAQAAF3WbKBolIg28pgYO8IF/bff3Kyz42esN8znWR8ElgddhTEYYzD89rQ/ooTry/D0lZJDEyRTUQVpHQ/dgGO2CqbD/+mNQDMBHuRZ4AgCxLIHXch8lNaoqG+Hg1kB1rfHa0cxk7llEqTyTXMxUhNysvhTm0ZZgUijwRHxMQFVZDlxrMVaZ4ZY+fI52Y04SDXVVFnDc0T1En/zlnjwGj7ZiN+mH/i0uxjwCVAhjsLlzEzvxpE5/WBxPKZHiejQP7CwZnyA3s6ANCzvhX/IXhJntjfk2aLYbkoAZZqadWKDET2EHU4bBKefhHp4P6Vo1VZGiwvYdjGz+/oKPOw25nhxwsNIP7J9PMw==~4404273~4468784
+      domain: lowes.com
+      path: /
+      secure: false
+      httpOnly: false
+      creation: 2025-02-18T07:23:26.903Z
+      lastAccessed: 2025-02-21T13:03:51.526Z
+    - id: 53446fb2-e2b7-4af5-a9c0-8bb0472c2a3e
+      key: JSESSIONID
+      value: ADCE545969421F349008D725D7843FD9
+      domain: svc.storedvalue.com
+      path: /oltp-gift
+      secure: true
+      httpOnly: true
+      creation: 2025-03-11T15:49:47.625Z
+      hostOnly: true
+      lastAccessed: 2025-03-11T15:49:47.625Z
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1722855454479
+    modified: 1753874745393
+    isPrivate: false
+  subEnvironments:
+    - name: DEV- KONG-RUE
+      meta:
+        id: env_ab963183bed446e6a2027c3f89562072
+        created: 1696520350887
+        modified: 1752787850239
+        isPrivate: false
+        sortKey: 1696520350887
+      data:
+        API-GATEWAY-DEV: https://apis-cde-dev.lowes.com
+        clientId: 90705329553c6ed898b9cdc86965e6ad
+        secret: 6c5e6d307c1493936a1c8b88ab082cd9
+        serverName: b5571a79-62e8-48f2-beed-ad6e4672764c
+        traceId: b5571a79-62e8-48f2-beed-ad6e4672764c
+        userToken: ""
+    - name: QA-KONG-RUE
+      meta:
+        id: env_e5ed550714964de9a1465f4bb1c3bf6a
+        created: 1700635252451
+        modified: 1753874745387
+        isPrivate: false
+        sortKey: 1696520350937
+      data:
+        API-GATEWAY-QA: https://apis-cde-stage.lowes.com
+        clientId: cf50e80ab88b3bc3733f2ae6e043ca18
+        secret: 5436b186b8011e886ead794003255447
+        serverName: c79c3aab-84af-4488-a404-5b69a5096cad
+        traceId: c79c3aab-84af-4488-a404-5b69a5096cad
+        userTokenQA: ""
+    - name: PROD-KONG-RUE
+      meta:
+        id: env_b5c8d979972645b2906c596f80b6e785
+        created: 1702374747017
+        modified: 1742390701273
+        isPrivate: false
+        sortKey: 1702374747017
+      data:
+        API-GATEWAY-PROD: https://apis-cde.lowes.com
+        clientIdPROD: a87f0875a0eb1879358d6f34e4eca640
+        secretPROD: d006019be952bbab1d712bbaf88c0d5e
+        userTokenPROD: Bearer...
+        traceId: ""
+        serverName: ""
+    - name: PROD-KONG-POP
+      meta:
+        id: env_e471fce76b03483486f7480522948983
+        created: 1703669076413
+        modified: 1703669105265
+        isPrivate: false
+        sortKey: 1702374747067
+      data:
+        API-GATEWAY-PROD: https://apis-cde.lowes.com
+        clientIdPROD: b907bb34840d35d3c789faef59f724ae
+        secretPROD: c6ac21eec6891cc4fa589b3d6f848065
+        userTokenPROD: Bearer...
+        traceId: ""
+        serverName: ""
+    - name: QA-KONG-POP
+      meta:
+        id: env_e29b3d23cc3c419ab7c3a848bb77807e
+        created: 1725294858747
+        modified: 1745321076108
+        isPrivate: false
+        sortKey: 1699447548977
+      data:
+        API-GATEWAY-QA: https://apis-cde-stage.lowes.com
+        clientId: f4dd9fd0d9433775ca6edf78600b8577
+        secret: 7275074f68332fecaeae999b4c9869fd
+        serverName: 190fd47a-55ae-42ef-ac00-60878baeed67
+        traceId: 190fd47a-55ae-42ef-ac00-60878baeed67
+        userTokenQA: ""
+    - name: QA-KONG-BCS
+      meta:
+        id: env_f5c29e5dfc434cef8af100bc3ee7d192
+        created: 1727762218506
+        modified: 1727762252417
+        isPrivate: false
+        sortKey: 1700911147997
+      data:
+        API-GATEWAY-QA: https://apis-cde-stage.lowes.com
+        clientId: 288ce5eee27ea1a504e904700fd6ec9c
+        secret: 47c839395771c0c3d4143f89d21dc8c8
+        traceId: 190fd47a-55ae-42ef-ac00-60878baeed67
+        userTokenQA: ""
+    - name: QA-KONG-POP (Copy)
+      meta:
+        id: env_d00c58dc3e6d4ce3a40bb398466de6c0
+        created: 1739801452054
+        modified: 1739801588096
+        isPrivate: false
+        sortKey: 1700179348487
+      data:
+        API-GATEWAY-DEV: https://apis-b2b-dev.lowes.com
+        clientId: 50fb6b0b760b6c859c127c7cb167e806
+        secret: 1ea03fc839b12fee74891db9c5557551
+        userTokenDEV: ""
+      color: "#ffffff"

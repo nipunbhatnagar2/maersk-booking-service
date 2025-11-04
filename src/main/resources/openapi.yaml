@@ -1,0 +1,174 @@
+openapi: 3.1.0
+info:
+  title: Maersk Booking Service API
+  version: 1.0.0
+  description: Service to check container availability and create bookings.
+servers:
+  - url: http://localhost:8080
+    description: Local server
+paths:
+  /api/bookings/check:
+    post:
+      summary: Check container availability
+      description: Calls an external service to check if the requested containers are available.
+      tags: [Bookings]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/BookingRequest'
+            examples:
+              valid:
+                value:
+                  containerType: DRY
+                  containerSize: 20
+                  origin: India
+                  destination: Singapore
+                  quantity: 5
+      responses:
+        '200':
+          description: Availability response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AvailabilityResponse'
+              examples:
+                available:
+                  value:
+                    available: true
+                notAvailable:
+                  value:
+                    available: false
+        '400':
+          description: Validation error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '500':
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+  /api/bookings:
+    post:
+      summary: Create a booking
+      description: Persists a booking and returns a booking reference Id
+      tags: [Bookings]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/BookingCreateRequest'
+            examples:
+              valid:
+                value:
+                  containerType: DRY
+                  containerSize: 20
+                  origin: India
+                  destination: Singapore
+                  quantity: 5
+                  timestamp: 2025-10-12T13:53:09Z
+      responses:
+        '200':
+          description: Booking created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/BookingCreateResponse'
+              examples:
+                example:
+                  value:
+                    bookingRef: '957000001'
+        '400':
+          description: Validation error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '500':
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+components:
+  schemas:
+    ContainerType:
+      type: string
+      enum: [DRY, REEFER]
+    BookingRequest:
+      type: object
+      required: [containerType, containerSize, origin, destination, quantity]
+      properties:
+        containerType:
+          $ref: '#/components/schemas/ContainerType'
+        containerSize:
+          type: integer
+          enum: [20, 40]
+        origin:
+          type: string
+          minLength: 5
+          maxLength: 20
+        destination:
+          type: string
+          minLength: 5
+          maxLength: 20
+        quantity:
+          type: integer
+          minimum: 1
+          maximum: 100
+        timestamp:
+          type: string
+          description: ISO-8601 UTC timestamp (Z)
+          example: 2025-10-12T13:53:09Z
+    BookingCreateRequest:
+      type: object
+      required: [containerType, containerSize, origin, destination, quantity, timestamp]
+      properties:
+        containerType:
+          $ref: '#/components/schemas/ContainerType'
+        containerSize:
+          type: integer
+          enum: [20, 40]
+        origin:
+          type: string
+          minLength: 5
+          maxLength: 20
+        destination:
+          type: string
+          minLength: 5
+          maxLength: 20
+        quantity:
+          type: integer
+          minimum: 1
+          maximum: 100
+        timestamp:
+          type: string
+          format: date-time
+          description: ISO-8601 UTC timestamp (Z)
+          pattern: '^\\d{4}-[01]\\d-[0-3]\\dT[0-2]\\d:[0-5]\\d:[0-5]\\dZ$'
+          example: 2020-10-12T13:53:09Z
+    AvailabilityResponse:
+      type: object
+      required: [available]
+      properties:
+        available:
+          type: boolean
+    BookingCreateResponse:
+      type: object
+      required: [bookingRef]
+      properties:
+        bookingRef:
+          type: string
+          pattern: '^957\\d{6}$'
+          example: '957000001'
+    ErrorResponse:
+      type: object
+      properties:
+        message:
+          type: string
+          example: Sorry there was a problem processing your request

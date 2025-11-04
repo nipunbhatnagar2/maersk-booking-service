@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: booking-service
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/container_booking
+server:
+  port: 8080
+
+maersk:
+  external:
+    check-available-url: https://maersk.com/api/bookings/checkAvailable
+
+springdoc:
+  api-docs:
+    enabled: true
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    url: /openapi.yaml
